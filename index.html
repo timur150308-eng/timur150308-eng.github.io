@@ -10,13 +10,17 @@
 @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap');
 
 :root {
-  --blue: #123f91;
-  --blue-light: #2459aa;
-  --cream: #f7f4ed;
-  --white: #fffdf8;
-  --text: #19253b;
-  --muted: #737d8e;
-  --gold: #d8a85c;
+  --blue: #704348;
+  --blue-light: #98676A;
+  --cream: #F4EDE2;
+  --white: #FFFCF7;
+  --text: #46352F;
+  --muted: #897B72;
+  --gold: #D6B77A;
+
+  --pink: #B98283;
+  --coffee: #80604B;
+  --sage: #DDE2D5;
 }
 
 * {
@@ -507,6 +511,124 @@ footer p {
 
   .banner h2 { font-size: 35px; }
 }
+  /* НОВЫЙ ФИРМЕННЫЙ СТИЛЬ */
+
+body {
+  background: var(--white);
+  color: var(--text);
+}
+
+header {
+  background: rgba(255,252,247,.96);
+}
+
+.logo {
+  color: var(--coffee);
+}
+
+.hero {
+  background: #704348;
+}
+
+.hero p,
+.hero .eyebrow {
+  color: #F4E5DC;
+}
+
+.hero img {
+  border: 7px solid #ffffff25;
+}
+
+.btn {
+  background: var(--coffee);
+}
+
+.btn:hover {
+  background: #684B3B;
+}
+
+.btn-white {
+  background: #F4EDE2;
+  color: #704348;
+}
+
+.ticker {
+  background: #E9D9CC;
+  color: #704348;
+}
+
+.subtitle {
+  color: var(--pink);
+}
+
+.menu-section {
+  background: #F4EDE2;
+}
+
+.tab.active,
+.tab:hover {
+  background: #704348;
+  border-color: #704348;
+}
+
+.price,
+.event-card small,
+.contact-row strong {
+  color: #80604B;
+}
+
+.events-section {
+  background: #EDE9E1;
+}
+
+.event-card {
+  background: #FFFCF7;
+}
+
+.banner {
+  background: #704348;
+}
+
+.contact-box {
+  background: #E9D9CC;
+}
+
+footer {
+  background: #49302F;
+}
+
+footer p {
+  color: #E8D7CA;
+}
+
+.menu-card {
+  background: #FFFCF7;
+  border: 1px solid #E8DED2;
+}
+
+.menu-card:hover {
+  box-shadow: 0 12px 30px #70434818;
+}
+
+.features strong {
+  color: #98676A;
+}
+
+nav a:hover {
+  color: #B98283;
+}
+
+.contact-row {
+  border-color: #E8DED2;
+}
+
+form input,
+form textarea {
+  background: #FFFCF7;
+  color: #46352F;
+  border-color: #D9C9BA;
+}
+  
 </style>
 </head>
 
@@ -739,21 +861,37 @@ footer p {
         <strong>Ежедневно</strong>
       </div>
 
-      <div class="contact-row">
-        <span>Адрес</span>
-        <strong>Добавьте адрес</strong>
-      </div>
+    <div class="contact-row">
+  <span>Режим работы</span>
+  <strong>Ежедневно, 08:00–22:00</strong>
+</div>
 
-      <div class="contact-row">
-        <span>Телефон</span>
-        <strong>Добавьте телефон</strong>
-      </div>
+<div class="contact-row">
+  <span>Адрес</span>
+  <strong>Большая Покровская, д. 20</strong>
+</div>
 
-      <div class="contact-row">
-        <span>Социальные сети</span>
-        <strong>Добавьте ссылки</strong>
-      </div>
-    </div>
+<div class="contact-row">
+  <span>Телефон</span>
+  <strong>
+    <a href="tel:+78312154872">
+      +7 831 215-48-72
+    </a>
+  </strong>
+</div>
+
+<div class="contact-row">
+  <span>Социальные сети</span>
+  <strong>
+    <a
+      href="https://vk.ru/club243745468"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      ВКонтакте ↗
+    </a>
+  </strong>
+</div>
 
     <div class="contact-box">
       <div class="subtitle">Сотрудничество</div>
